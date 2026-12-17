@@ -1,0 +1,6 @@
+{
+  "name": "PayFlow",
+  "description": "Invoice, Payment Link & Cashflow Tracker for freelancers and digital agencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
